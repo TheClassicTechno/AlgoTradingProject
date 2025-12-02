@@ -1,0 +1,106 @@
+Stock PNL Report
+
+Strategy: RSI Strategy (Best Performing)
+Initial Capital per Stock: $14,285.71
+Total Initial Capital: $100,000.00
+Date: December 2, 2025
+
+
+INDIVIDUAL STOCK RESULTS:
+
+1. GOOGL (Google)
+   Starting Capital:    $14,285.71
+   Final Value:         $30,707.95
+   Profit/Loss:         +$16,422.24
+   Return:              +114.96%
+   Status:              PROFIT
+
+2. NFLX (Netflix)
+   Starting Capital:    $14,285.71
+   Final Value:         $24,449.92
+   Profit/Loss:         +$10,164.21
+   Return:              +71.15%
+   Status:              PROFIT
+
+3. AAPL (Apple)
+   Starting Capital:    $14,285.71
+   Final Value:         $20,744.67
+   Profit/Loss:         +$6,458.96
+   Return:              +45.21%
+   Status:              PROFIT
+
+4. AMZN (Amazon)
+   Starting Capital:    $14,285.71
+   Final Value:         $18,333.36
+   Profit/Loss:         +$4,047.65
+   Return:              +28.33%
+   Status:              PROFIT
+
+5. META (Facebook/Meta)
+   Starting Capital:    $14,285.71
+   Final Value:         $17,361.50
+   Profit/Loss:         +$3,075.79
+   Return:              +21.53%
+   Status:              PROFIT
+
+6. UBER (Uber)
+   Starting Capital:    $14,285.71
+   Final Value:         $14,407.05
+   Profit/Loss:         +$121.34
+   Return:              +0.85%
+   Status:              PROFIT
+
+7. MSFT (Microsoft)
+   Starting Capital:    $14,285.71
+   Final Value:         $13,551.95
+   Profit/Loss:         -$733.76
+   Return:              -5.14%
+   Status:              LOSS
+
+
+PORTFOLIO SUMMARY:
+
+
+Total Starting Capital:     $100,000.00
+Total Final Capital:        $139,556.40
+Total Profit/Loss:          +$39,556.40
+Overall Return:             +39.56%
+
+Winning Stocks:             6 out of 7 (85.71%)
+Losing Stocks:              1 out of 7 (14.29%)
+
+Biggest Winner:             GOOGL (+$16,422.24)
+Biggest Loser:              MSFT (-$733.76)
+
+Average Win Rate:           93.75%
+Total Trades:               279
+
+
+PROFIT BREAKDOWN BY STOCK:
+
+
+GOOGL:  $16,422.24  ████████████████████████████████████████████
+NFLX:   $10,164.21  ███████████████████████████
+AAPL:   $6,458.96   █████████████████
+AMZN:   $4,047.65   ███████████
+META:   $3,075.79   ████████
+UBER:   $121.34     ▌
+MSFT:   -$733.76    (LOSS)
+
+
+KEY INSIGHTS:
+
+
+- Google (GOOGL) was the star performer, more than doubling our investment
+- Netflix (NFLX) also showed exceptional growth with 71% return
+- Microsoft (MSFT) was the only stock that lost money
+- Even with one losing stock, the portfolio gained nearly 40% overall
+- The RSI strategy had a 93.75% win rate across all trades
+- Total profit was $39,556.40 on a $100,000 investment
+
+
+DATA SOURCE: Yahoo Finance (Real Market Data)
+BACKTEST PERIOD: December 2023 - December 2025 (2 years)
+STRATEGY: RSI (Relative Strength Index)
+COMMISSION: 0.1% per trade
+
